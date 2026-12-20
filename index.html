@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vlasoffstudio — Салон декоративной штукатурки | ЦМ «Кубатура»</title>
+    <meta
+      name="description"
+      content="Салон декоративной штукатурки Vlasoffstudio в стильных тонах с коллекцией золотистых образцов. Шоурум в центре мебели и интерьера «Кубатура»."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#hero" class="logo" aria-label="AURUM">
+          <img
+            src="assets/images/logo.svg"
+            alt="AURUM — Салон декоративной штукатурки"
+          />
+        </a>
+        <nav class="nav" id="nav">
+          <a href="#samples" class="nav__link">Образцы</a>
+          <a href="#services" class="nav__link">Услуги</a>
+          <a href="#about" class="nav__link">О салоне</a>
+          <a href="#map" class="nav__link">Карта и адрес</a>
+          <a href="tel:+79990000000" class="btn btn--outline btn--sm"
+            >+7 (965) 784-89-97</a
+          >
+        </nav>
+        <button class="burger" id="burger" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <span class="badge">ЦМ «Кубатура»</span>
+        <h1 class="hero__title">
+          Современный стиль<br />и <span>золотые</span> фактуры
+        </h1>
+        <p class="hero__subtitle">
+          Салон премиальной декоративной штукатурки. Авторские образцы в
+          оттенках золота, шампани и бронзы с подбором под освещение вашего
+          интерьера.
+        </p>
+        <div class="hero__actions">
+          <a href="#samples" class="btn btn--gold">Смотреть образцы</a>
+          <a href="#map" class="btn btn--ghost">Посмотреть на карте</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <strong>320+</strong>
+            <span>образцов в шоуруме</span>
+          </div>
+          <div class="stat">
+            <strong>20+ лет</strong>
+            <span>опыт мастеров</span>
+          </div>
+          <div class="stat">
+            <strong>5 лет</strong>
+            <span>гарантия на работы</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Samples -->
+    <section class="section" id="samples">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Золотая коллекция</span>
+          <h2 class="section__title">Образцы покрытий</h2>
+          <p class="section__desc">
+            Каждая фактура наносится вручную. Приезжайте в «Кубатуру», чтобы
+            увидеть, как золотистые переливы играют при разном освещении.
+          </p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Фильтр образцов">
+          <button class="filter-btn active" data-filter="all">
+            Все образцы
+          </button>
+          <button class="filter-btn" data-filter="silk">Шёлк и глянец</button>
+          <button class="filter-btn" data-filter="stone">
+            Камень и бронза
+          </button>
+        </div>
+
+        <div class="grid grid--2" id="samplesGrid">
+          <article class="card" data-category="silk">
+            <div class="card__media">
+              <img
+                src="assets/images/sample-gold-venetian.jpg"
+                alt="Образец: Венецианское золото"
+              />
+              <span class="card__tag">Хит сезона</span>
+            </div>
+            <div class="card__body">
+              <h3>Венецианское золото</h3>
+              <p>
+                Многослойное покрытие с эффектом полированного мрамора и
+                благородным золотистым сиянием при вечернем свете.
+              </p>
+              <div class="card__meta">
+                <span class="price">от 2 450 ₽ / м²</span>
+                <a href="#map" class="link-gold">В шоуруме →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="stone">
+            <div class="card__media">
+              <img
+                src="assets/images/sample-gold-travertine.jpg"
+                alt="Образец: Травертин Шампань"
+              />
+              <span class="card__tag">Минеральная</span>
+            </div>
+            <div class="card__body">
+              <h3>Травертин «Шампань»</h3>
+              <p>
+                Натуральная пористая фактура камня с тёплым золотистым подтоном.
+                Идеально для гостиных, холлов и лестниц.
+              </p>
+              <div class="card__meta">
+                <span class="price">от 1 950 ₽ / м²</span>
+                <a href="#map" class="link-gold">В шоуруме →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="silk">
+            <div class="card__media">
+              <img
+                src="assets/images/sample-gold-silk.jpg"
+                alt="Образец: Мокрый шёлк Янтарь"
+              />
+              <span class="card__tag">Премиум</span>
+            </div>
+            <div class="card__body">
+              <h3>Мокрый шёлк «Янтарь»</h3>
+              <p>
+                Деликатный перламутровый эффект ткани, меняющий глубину
+                золотистого оттенка в зависимости от угла зрения.
+              </p>
+              <div class="card__meta">
+                <span class="price">от 1 750 ₽ / м²</span>
+                <a href="#map" class="link-gold">В шоуруме →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="stone">
+            <div class="card__media">
+              <img
+                src="assets/images/sample-gold-bronze.jpg"
+                alt="Образец: Декоративная бронза"
+              />
+              <span class="card__tag">Влагостойкий</span>
+            </div>
+            <div class="card__body">
+              <h3>Состаренная бронза</h3>
+              <p>
+                Выразительная тёмно-золотистая фактура для акцентных стен,
+                кабинетов и современных интерьеров в стиле минимализм.
+              </p>
+              <div class="card__meta">
+                <span class="price">от 3 100 ₽ / м²</span>
+                <a href="#map" class="link-gold">В шоуруме →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Сервис</span>
+          <h2 class="section__title">Полный цикл работ</h2>
+        </div>
+        <div class="grid grid--3">
+          <div class="service-box">
+            <div class="service-box__num">01</div>
+            <h3>Подбор и выкрасы</h3>
+            <p>
+              Изготавливаем индивидуальные планшеты 50×50 см под ваше освещение,
+              пол и мебель за 2–3 дня.
+            </p>
+          </div>
+          <div class="service-box">
+            <div class="service-box__num">02</div>
+            <h3>Расчёт материалов</h3>
+            <p>
+              Точный расчёт расхода декоративной штукатурки, грунтов и защитных
+              лаков по вашему плану.
+            </p>
+          </div>
+          <div class="service-box">
+            <div class="service-box__num">03</div>
+            <h3>Авторское нанесение</h3>
+            <p>
+              Сертифицированные мастера выполнят подготовку стен и чистовое
+              нанесение под ключ с гарантией.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__media">
+          <img
+            src="assets/images/showroom-gold-dark.jpg"
+            alt="Стена шоурума AURUM в ЦМ Кубатура"
+          />
+          <div class="about__frame"></div>
+        </div>
+        <div class="about__content">
+          <span class="eyebrow">О салоне</span>
+          <h2 class="section__title">Живое золото на глубоком фоне</h2>
+          <p>
+            В шоуруме <strong>AURUM</strong> вы можете оценить крупноформатные
+            выкрасы при дневном и тёплом вечернем свете, прикоснуться к каждому
+            рельефу и подобрать сочетание оттенков напрямую с технологом.
+          </p>
+          <ul class="check-list">
+            <li>Экологичные составы и стойкие пигменты без запаха</li>
+            <li>Высокая износостойкость и лёгкий уход за стенами</li>
+            <li>Специальные условия для дизайнеров и архитекторов</li>
+          </ul>
+          <a href="tel:+79990000000" class="btn btn--gold">Позвонить в салон</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map & Location -->
+    <section class="section section--alt" id="map">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Как нас найти</span>
+          <h2 class="section__title">Шоурум на карте — ЦМ «Кубатура»</h2>
+          <p class="section__desc">
+            Приезжайте посмотреть золотистые образцы вживую. Удобная парковка и
+            всё для интерьера рядом.
+          </p>
+        </div>
+
+        <div class="map-layout">
+          <div class="map-info">
+            <div class="info-item">
+              <span class="info-item__label">Локация</span>
+              <strong>ЦМ «Кубатура»</strong>
+            </div>
+            <div class="info-item">
+              <span class="info-item__label">Режим работы</span>
+              <strong>Ежедневно, 10:00 — 21:00</strong>
+            </div>
+            <div class="info-item">
+              <span class="info-item__label">Телефон</span>
+              <a href="tel:+79990000000"><strong>+7 (965) 784-89-97</strong></a>
+            </div>
+            <div class="info-item">
+              <span class="info-item__label">Секция</span>
+              <span>Укажите этаж и номер секции</span>
+            </div>
+            <div class="map-info__actions">
+              <a
+                href="https://kubaturamall.ru/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--gold btn--full"
+              >
+                Сайт ТЦ «Кубатура» ↗
+              </a>
+              <a
+                href="https://yandex.ru/maps/?text=ЦМ%20Кубатура"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--full"
+              >
+                Построить маршрут
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?text=%D0%A6%D0%9C%20%D0%9A%D1%83%D0%B1%D0%B0%D1%82%D1%83%D1%80%D0%B0&z=15"
+              title="Карта проезда в ЦМ Кубатура"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <img src="assets/images/logo.svg" alt="AURUM" height="38" />
+          <p>Салон декоративной штукатурки в ЦМ «Кубатура».</p>
+        </div>
+        <div class="footer__copy">
+          © <span id="year"></span> AURUM. Все права защищены.
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

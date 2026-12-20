@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 56" width="226" height="56">
+  <defs>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E0A6"/>
+      <stop offset="50%" stop-color="#C99C42"/>
+      <stop offset="100%" stop-color="#8C6520"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4, 6)">
+    <rect x="2" y="2" width="40" height="40" fill="none" stroke="url(#goldAccent)" stroke-width="1.8"/>
+    <path d="M11 35 L22 9 L33 35" fill="none" stroke="url(#goldAccent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="15.5" y1="26" x2="28.5" y2="26" stroke="url(#goldAccent)" stroke-width="1.8"/>
+    <circle cx="22" cy="18" r="1.8" fill="url(#goldAccent)"/>
+  </g>
+  <text x="58" y="30" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="5" fill="url(#goldAccent)" font-weight="600">AURUM</text>
+  <text x="59" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="8" letter-spacing="2.4" fill="#9DA1AA">ДЕКОРАТИВНАЯ ШТУКАТУРКА</text>
+</svg>
